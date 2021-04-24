@@ -16,3 +16,7 @@ When I open an image for the first time, I always open a Playground, then a Syst
 So the System Browser is pretty much a file browser, where the last "file" column has an additional feature that not all file browsers provide: it lists the function declarations in the source code "file" you've selected.  This is possible, in part, because the environment is specialized: You're not using a general-purpose file browser to look at _any_ files on your system; you're using a file browser specifically adapted to looking at _source code files_.  And because of that, you have one more nice feature: Just click the method declaration and it knows to make the "file" contents appear in the source code pane below, ready to edit.
 
 Of course, the packages, classes, categories, and methods are not exactly _files_ and _directories_; they're closer to files that have been already opened for you -- they're "in memory" ready to edit or run -- yet they're still represented in a familiar file system-like hierarchy.  _This is not new_.  It's familiar.
+
+![The Pharo "Calypso" System Browser](https://github.com/tbrunz/polyroots/blob/main/images/pharo-system-browser.png)
+
+So, what to create?  I decided to make something a little more generic than just "Cubic Polynomial Solver" -- that's too narrow.  "Polynomial Solver" is better, but what if I wanted to dabble in other types of equations?  So I settled on a package called "Equation".
