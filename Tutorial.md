@@ -89,19 +89,19 @@ Right-click on the name of the class, in the class list above (second column) an
 
 ![](https://github.com/tbrunz/polyroots/blob/main/images/pharo-polynomial-accessors.png)
 
-Next we should make a "convenience method" to allow a user to create a new Polynomial object and set its **coefficients** array all at once.  (We could call **new** on the class, then call **coefficients:** on the instance, but let's be nice and provide one method.)  The typical method name for this in Pharo is **with:**, so we define a class method #with: by making sure the "Class side" radio button is clicked and bring the "Class side method" tab in the code pane forward.
+Next we should make a "convenience method" to allow a user to create a new Polynomial object and set its **coefficients** array all at once.  (We could call **new** on the class, then call **coefficients:** on the instance, but let's be nice and provide one method.)  The typical method name for this in Pharo is **with:**, so we define a class method #with: by making sure the **Class side** radio button is clicked and bring the **Class side method** tab in the code pane forward.
 
 Editing the template, we only need one statement: Return (`^`) the result of a two-stage expression, which first instructs **self** (i.e., the class Polynomial) to create a new instance, then tell the instance (the result of #new) to set its variable, **coefficients** to the argument passed into the method.  Note that we have to use the #coefficients: accessor method we just created, because while we're sending this message to an instance that we created, this is _not_ an instance method; instance variables are _private_, and are only in scope within an instance method.
 
-Also note that we don't do any checks on the argument -- not here, at least.  Such checks don't belong here!  We'll just assume at this point that the user passed a sensible value; it's checked elsewhere, in an instance method.
+Also note that we don't do any checks on the argument -- not here, at least.  Such checks don't belong here!  We'll just assume at this point that the user passed a sensible value; it's checked elsewhere, in an instance method.  Even the class that created an instance cannot 'see' the private variables of one of its instances.
 
 ![](https://github.com/tbrunz/polyroots/blob/main/images/pharo-polynomial-constructor-method.png)
 
-How to use this constructor method?  Open a Playground and ask our Polynomial class to make us an instance.  For example, suppose we have
+How to use this constructor method?  Open a **Playground** and ask our **Polynomial** class to make us an instance.  For example, suppose we have the polynomial equation
 ```
 x^4 + 2x^3 - 13x^2 -14x + 24 = 0
 ```
-then we can create this and ask it to find its roots with the method we created earlier:
+We can create this and ask it to find its roots with the method we created earlier:
 
 ![](https://github.com/tbrunz/polyroots/blob/main/images/pharo-polynomial-create-in-playground.png)
 
