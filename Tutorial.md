@@ -6,7 +6,9 @@ Pharo doesn't have native complex numbers, but the [**PolyMath**](https://github
 
 So let's create a tutorial on how to do this in Pharo!
 
-First, how to start a Pharo application like this?  Begin by creating a new Pharo image...  The easiest way is to start [**PharoLauncher**](https://pharo.org/download) and use its GUI to create a new image from an "official distribution" template.  I used the 64-bit Pharo 9 template.  (9 is in beta, about to be released, and seems stable; some of the tools have new features/polishes that look interesting.)
+How to get started?  We begin by creating a new Pharo image...  The easiest way to do that is to open [**PharoLauncher**](https://pharo.org/download) and use its GUI to create a new image from an "official distribution" template.  I used the 64-bit Pharo 9 template.  (9 is in beta, about to be released, and seems stable; some of the tools have new features/polishes that look interesting.)
+
+![](https://github.com/tbrunz/polyroots/blob/main/images/pharo-pharolauncher.png)
 
 When I open an image for the first time, I always open a **Playground**, then a **System Browser** (these are available from the menu bar, from left-clicking the image's "desktop" to get a pop-up menu, or from the keyboard: Ctrl-O+Ctrl-W and Ctrl-O+Ctrl-B).  In the System Browser window, you see 4 columns, similar to the MacOS Finder.  In fact, there's a close correspondence between what "Calypso", the system browser, shows you and what the OSX Finder shows you (with respect to code development).
 
