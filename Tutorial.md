@@ -2,7 +2,7 @@ I created a solution in Pharo last June for Cardano's formulas for solving a cub
 
 Recently I ran across another reference to Cardano's formulas, and decided to write a Pharo implementation that included Viète's formulas, which are a clever use of a trigonometric identity to solve the irreducible case -- avoiding the need to take cube roots of complex numbers.
 
-Pharo doesn't have native complex numbers, but the [**PolyMath** library](https://github.com/PolyMathOrg/PolyMath) addss them.  I wanted to make a quick & simple solution that doesn't require loading that library.  I also decided to make a Pharo application out my solution; that is, create a package & class.  And put everything in a GitHub repo...
+Pharo doesn't have native complex numbers, but the [**PolyMath** library](https://github.com/PolyMathOrg/PolyMath) adds them.  I wanted to make a quick & simple solution that doesn't require loading that library.  I also decided to make a Pharo application out my solution; that is, create a package & class.  And put everything in a GitHub repo...
 
 How to start something like this?  Begin by creating a new Pharo image...  The easiest way is to start [**PharoLauncher**](https://pharo.org/download) and use its GUI to create a new image from an "official distribution" template.  I used the 64-bit Pharo 9 template.  (9 is in beta, about to be released, and seems stable; some of the tools have new features/polishes that look interesting.)
 
