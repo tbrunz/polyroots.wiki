@@ -6,3 +6,10 @@ Recently I ran across another reference to Cardano's formula, and decided to wri
 Pharo doesn't have native complex numbers, but the [**PolyMath**](https://github.com/PolyMathOrg/PolyMath) library adds them.  I wanted to make a quick & simple solution that doesn't require loading that library.  I also decided to make a Pharo application out my solution; that is, create a package & class.  And put everything in a GitHub repo...
 
 So let's create a tutorial on how to do this in Pharo!
+
+- Tutorial 01 - Getting Started
+- Tutorial 02 - Creating a Class
+- Tutorial 03 - Creating a Method
+- Tutorial 04 - Initializing Classes & Instances
+- Tutorial 05 - Creating Accessors & Constructors
+- Tutorial 06 - Running the Application
